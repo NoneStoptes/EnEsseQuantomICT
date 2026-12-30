@@ -1,0 +1,214 @@
+{
+  "versions": {
+    "google-fonts": "92345ac0dbb28d27dbd32f3a782e84c55eaac214",
+    "noto-emoji": "8998f5dd683424a73e2314a8c1f1e359c19e8742",
+    "reveal": "5.1.0"
+  },
+  "emoji": {
+    "♻️": "emoji/emoji_u267b.svg",
+    "⚠️": "emoji/emoji_u26a0.svg",
+    "⚡": "emoji/emoji_u26a1.svg",
+    "🎣": "emoji/emoji_u1f3a3.svg",
+    "🐛": "emoji/emoji_u1f41b.svg",
+    "👤": "emoji/emoji_u1f464.svg",
+    "💀": "emoji/emoji_u1f480.svg",
+    "💉": "emoji/emoji_u1f489.svg",
+    "💡": "emoji/emoji_u1f4a1.svg",
+    "💻": "emoji/emoji_u1f4bb.svg",
+    "📁": "emoji/emoji_u1f4c1.svg",
+    "📄": "emoji/emoji_u1f4c4.svg",
+    "📌": "emoji/emoji_u1f4cc.svg",
+    "📚": "emoji/emoji_u1f4da.svg",
+    "📧": "emoji/emoji_u1f4e7.svg",
+    "📰": "emoji/emoji_u1f4f0.svg",
+    "🔍": "emoji/emoji_u1f50d.svg",
+    "🔑": "emoji/emoji_u1f511.svg",
+    "🔓": "emoji/emoji_u1f513.svg",
+    "🔗": "emoji/emoji_u1f517.svg",
+    "🕵️": "emoji/emoji_u1f575.svg",
+    "🚨": "emoji/emoji_u1f6a8.svg",
+    "🛒": "emoji/emoji_u1f6d2.svg",
+    "🛡️": "emoji/emoji_u1f6e1.svg",
+    "🤖": "emoji/emoji_u1f916.svg",
+    "🥷": "emoji/emoji_u1f977.svg",
+    "🧠": "emoji/emoji_u1f9e0.svg",
+    "🧪": "emoji/emoji_u1f9ea.svg"
+  },
+  "files": {
+    "fonts/Inter.ttf": {
+      "url": "https://raw.githubusercontent.com/google/fonts/92345ac0dbb28d27dbd32f3a782e84c55eaac214/ofl/inter/Inter%5Bopsz,wght%5D.ttf",
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+    },
+    "fonts/ShareTechMono.ttf": {
+      "url": "https://raw.githubusercontent.com/google/fonts/92345ac0dbb28d27dbd32f3a782e84c55eaac214/ofl/sharetechmono/ShareTechMono-Regular.ttf",
+      "sha256": "9ceab1f87414829af259c0f537573ae03ef7dd3147c0b27a36a1a0beb6732677"
+    },
+    "licenses/Inter-OFL.txt": {
+      "url": "https://raw.githubusercontent.com/google/fonts/92345ac0dbb28d27dbd32f3a782e84c55eaac214/ofl/inter/OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    "licenses/ShareTechMono-OFL.txt": {
+      "url": "https://raw.githubusercontent.com/google/fonts/92345ac0dbb28d27dbd32f3a782e84c55eaac214/ofl/sharetechmono/OFL.txt",
+      "sha256": "9d96f445b6e9c701428811d0177f894874f8d6f07ecc30d568c506542368f3ff"
+    },
+    "licenses/Noto-Emoji-LICENSE.txt": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/LICENSE",
+      "sha256": "500bb1ccf43df7bbb522112f9133a52b16e1c35e809632f5d8609b179152de5b"
+    },
+    "reveal/reveal.css": {
+      "url": "https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css",
+      "sha256": "9cbc5082797d938f0ee780328790a131ae3d7bc5c09c176e77927c174f29e60a"
+    },
+    "reveal/reveal.js": {
+      "url": "https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js",
+      "sha256": "9736bf3d8918e391e8c07c85c53773800d4004dc25f948916e319ca371ca881a"
+    },
+    "reveal/notes.js": {
+      "url": "https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js",
+      "sha256": "288fe7cb27ff696a3e1c137b22b0cd117395a84dba2a703e2bfc3136e65612a8"
+    },
+    "licenses/Reveal-LICENSE.txt": {
+      "url": "https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/LICENSE",
+      "sha256": "34014800f4126ac2525e224166f099f26628612e95c41f76d70841b63138c989"
+    },
+    "emoji/emoji_u267b.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u267b.svg",
+      "sha256": "adc2dd4d08bf27fd9739750437bf9c2cfd730e7051f39444dde85134efe0e7b7"
+    },
+    "emoji/emoji_u26a0.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u26a0.svg",
+      "sha256": "040e0a04356c12994f61a7011f47c7f278394f039feb01b5f3b2f82be3c7cc1f"
+    },
+    "emoji/emoji_u26a1.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u26a1.svg",
+      "sha256": "411cd100c1cfb2106ca16b7a27c1571ccc758af74a137506198e6dfc06d4dd0e"
+    },
+    "emoji/emoji_u1f3a3.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f3a3.svg",
+      "sha256": "71f654cdebc056e0d5395a512e72b99c2fb31e5be4b6a2e43a7626b0b4241792"
+    },
+    "emoji/emoji_u1f41b.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f41b.svg",
+      "sha256": "467ab27a9d70f1d19f2d4e05bd3f4c4730a33e895304dc7749463cf091712445"
+    },
+    "emoji/emoji_u1f464.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f464.svg",
+      "sha256": "da981380e98a792dc7c11cd88e6193ae219a0c450adf2aaf16b80294846c402a"
+    },
+    "emoji/emoji_u1f480.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f480.svg",
+      "sha256": "ad67a7edfb36d64d164231e7bb3a6c8a6a4b3596d2a0a7ab637b87a82fa40799"
+    },
+    "emoji/emoji_u1f489.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f489.svg",
+      "sha256": "3359c6a68a91435df38ee69835fd3a276ea25acd5aeec683753d11bea8cf40fd"
+    },
+    "emoji/emoji_u1f4a1.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f4a1.svg",
+      "sha256": "4c3d9c210c03271ebe63b9f86ab3e9a33d36483ed5920e116d7efed6c095def7"
+    },
+    "emoji/emoji_u1f4bb.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f4bb.svg",
+      "sha256": "5ca551df9696b924004ce572f955b0fb26f8bb1016f9da28581c5c2bf3624493"
+    },
+    "emoji/emoji_u1f4c1.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f4c1.svg",
+      "sha256": "4ad282fa2eeb7dfa745651a5f7ad5dcf4b987d179297b804a95eb8f13c5bbf96"
+    },
+    "emoji/emoji_u1f4c4.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f4c4.svg",
+      "sha256": "5b58055e4ac92eaf220492ed322cd01ac919fefa501af2eca0767f04fd01a3e1"
+    },
+    "emoji/emoji_u1f4cc.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f4cc.svg",
+      "sha256": "0761328a8fd806259702242b51480236298467598dda3e5a4ef8c3bb82a5e048"
+    },
+    "emoji/emoji_u1f4da.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f4da.svg",
+      "sha256": "35a1f48870a0b4bc2dabac1b22500a82488073c437b73e5905b1472f9fe3d6e8"
+    },
+    "emoji/emoji_u1f4e7.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f4e7.svg",
+      "sha256": "9029639ed5287c3d129fed3696a59179a45891741be046b62d215eb16d30ce16"
+    },
+    "emoji/emoji_u1f4f0.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f4f0.svg",
+      "sha256": "149211f7721810df26e1ba91a7ee7add02b92a33aca347a1fd43a1b053c70b1f"
+    },
+    "emoji/emoji_u1f50d.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f50d.svg",
+      "sha256": "298c6b6c93d56ae301efebd909ccfe0b991510667d2068adab4d68ee4c296a30"
+    },
+    "emoji/emoji_u1f511.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f511.svg",
+      "sha256": "b46b78a164f2f121e1afab7cdcaf17cbd6ee068b9b04ad2b3b06459da239f33a"
+    },
+    "emoji/emoji_u1f513.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f513.svg",
+      "sha256": "5f20354b41510446ac8db7aeb2a7d431de5244d3ec57ddeea47f4a6a96342aa7"
+    },
+    "emoji/emoji_u1f517.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f517.svg",
+      "sha256": "d3497f080ef330161f486fd209d5d6f2edbe9bb7971e662f806cd03b185dddf1"
+    },
+    "emoji/emoji_u1f575.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f575.svg",
+      "sha256": "8473d1a45f5b459cd4ea1aebd2a06e2d825f4c22d5c7dfc22cc74fafe4a9728d"
+    },
+    "emoji/emoji_u1f6a8.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f6a8.svg",
+      "sha256": "46f362ec986749d3c64183d10ab37ad716bc274d03f15bad82d6f1026c124e6a"
+    },
+    "emoji/emoji_u1f6d2.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f6d2.svg",
+      "sha256": "6773a80a0d4a26ce05444bd672e5f19b0df2bc108ea38e3b71c0404bc2bdfbc8"
+    },
+    "emoji/emoji_u1f6e1.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f6e1.svg",
+      "sha256": "d4fd525bc6fd90842dbdd4b2065727fe240cc44daa104842f3ef298f29820e5b"
+    },
+    "emoji/emoji_u1f916.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f916.svg",
+      "sha256": "054b7dd712d5585015afdd678f4f3b7bb41a73cc6c20b572a50344693420f532"
+    },
+    "emoji/emoji_u1f977.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f977.svg",
+      "sha256": "8f8abb7a82db101e93b67d5374a2be6ed67df2f6a152278bf23145579470ffb3"
+    },
+    "emoji/emoji_u1f9e0.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f9e0.svg",
+      "sha256": "77a7f330447c590c0b16d6b78553bb58e8d04d08570af77fbbd43c31d0fc54df"
+    },
+    "emoji/emoji_u1f9ea.svg": {
+      "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/8998f5dd683424a73e2314a8c1f1e359c19e8742/svg/emoji_u1f9ea.svg",
+      "sha256": "476dc975d42c4cda63e3e04514a3f27d0f0716b9e21f191359631afa78f22a44"
+    },
+    "fonts/Inter-Regular.ttf": {
+      "derived_from": "fonts/Inter.ttf",
+      "tool": "fonttools==4.60.1",
+      "axes": {
+        "opsz": 14,
+        "wght": 400
+      },
+      "sha256": "cc5f0b003369b64f43df1d7674743af3ae6c01137cf0831f8131ffced585f708"
+    },
+    "fonts/Inter-SemiBold.ttf": {
+      "derived_from": "fonts/Inter.ttf",
+      "tool": "fonttools==4.60.1",
+      "axes": {
+        "opsz": 14,
+        "wght": 600
+      },
+      "sha256": "210c32a069d3b6881a5a18a1fbaac2542a564cdb692e6bf1c2735085e66eb6d0"
+    },
+    "fonts/Inter-Bold.ttf": {
+      "derived_from": "fonts/Inter.ttf",
+      "tool": "fonttools==4.60.1",
+      "axes": {
+        "opsz": 14,
+        "wght": 700
+      },
+      "sha256": "021d0311a6a8462cdc2063e874d61c40c4aed29b43cf810cadbcf9e82080575d"
+    }
+  }
+}
