@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Quantum Computing &amp; Quantum Networks — IT26 Keynote v3</title>
+  <title>Quantum Computing &amp; Quantum Networks — IT26 Keynote</title>
   <link rel="stylesheet" href="assets/reveal/reveal.css">
   <link rel="stylesheet" href="assets/presentation.css" data-export-style="">
 </head>
@@ -23,7 +23,7 @@
     <div class="title-layout">
       <div class="title-top">
         <span class="pill pill-cyan mono">IT26 · QUANTUM ICT KEYNOTE</span>
-        <span class="mono slide-idx">01 / 12</span>
+        <span class="mono slide-idx">01 / 11</span>
       </div>
 
       <div class="title-hero-copy">
@@ -44,7 +44,7 @@
       </div>
 
       <div class="title-bottom">
-        <span class="foot-source mono">3 SPEAKERS · 12 SLIDES · 2 SOURCES (56 PP.)</span>
+        <span class="foot-source mono">3 SPEAKERS · 11 SLIDES · 2 SOURCES (56 PP.)</span>
         <span class="foot-source">Core Sources: Mohebi &amp; Mohseni (2025/2026) · Kozlowski et al. (2023)</span>
       </div>
     </div>
@@ -71,7 +71,7 @@
           <span class="act-seg is-dim"></span>
           <span class="act-seg is-dim"></span>
         </div>
-        <span class="mono slide-idx">02 / 12</span>
+        <span class="mono slide-idx">02 / 11</span>
       </div>
     </div>
 
@@ -193,7 +193,7 @@
           <span class="act-seg is-dim"></span>
           <span class="act-seg is-dim"></span>
         </div>
-        <span class="mono slide-idx">03 / 12</span>
+        <span class="mono slide-idx">03 / 11</span>
       </div>
     </div>
 
@@ -392,7 +392,7 @@
           <span class="act-seg is-dim"></span>
           <span class="act-seg is-dim"></span>
         </div>
-        <span class="mono slide-idx">04 / 12</span>
+        <span class="mono slide-idx">04 / 11</span>
       </div>
     </div>
 
@@ -506,7 +506,7 @@
           <span class="act-seg is-p2"></span>
           <span class="act-seg is-dim"></span>
         </div>
-        <span class="mono slide-idx">05 / 12</span>
+        <span class="mono slide-idx">05 / 11</span>
       </div>
     </div>
 
@@ -646,7 +646,7 @@
           <span class="act-seg is-p2"></span>
           <span class="act-seg is-dim"></span>
         </div>
-        <span class="mono slide-idx">06 / 12</span>
+        <span class="mono slide-idx">06 / 11</span>
       </div>
     </div>
 
@@ -755,7 +755,7 @@
           <span class="act-seg is-p2"></span>
           <span class="act-seg is-dim"></span>
         </div>
-        <span class="mono slide-idx">07 / 12</span>
+        <span class="mono slide-idx">07 / 11</span>
       </div>
     </div>
 
@@ -876,145 +876,9 @@
 </section>
 
 <!-- =========================================================
-     SLIDE 8 — PART 3 · S3 — CLASSICAL TCP/IP VS QUANTUM STACK
+     SLIDE 8 — PART 3 · S3 — REPEATERS, SWAPPING & TELEPORTATION
      ========================================================= -->
 <section class="slide" data-act="p3" data-background-color="#070b14" data-slide-number="8">
-  <div class="slide-content">
-    <div class="act-bar">
-      <div class="act-id mono">
-        <span class="act-pip"></span>
-        <span>PART 3 · SPEAKER 3</span>
-        <span class="act-section-tag">· ARCHITECTURE (RFC 9340)</span>
-      </div>
-      <div class="act-progress-wrap">
-        <div class="act-segments">
-          <span class="act-seg is-p1 is-dim"></span>
-          <span class="act-seg is-p2 is-dim"></span>
-          <span class="act-seg is-p3"></span>
-        </div>
-        <span class="mono slide-idx">08 / 12</span>
-      </div>
-    </div>
-
-    <div class="slide-head">
-      <h2>Classical TCP/IP vs Quantum Stack</h2>
-      <span class="pill pill-indigo">IRTF RFC 9340 §§ 4.1, 5.1, 5.3.1, 7</span>
-    </div>
-
-    <div class="slide-body">
-      <div class="card card-indigo" style="flex: 1 1 auto; justify-content: center;">
-        <div class="svg-frame">
-          <svg viewBox="0 0 1680 488" role="img" aria-label="Side-by-side architecture comparing Classical TCP/IP with bits, optical amplifiers, store-and-forward, and headers plus ARQ against Quantum Internet RFC 9340 with Bell pairs, quantum repeaters, store-and-swap, and control plane plus 2 data planes">
-            <!-- Headers -->
-            <text x="390" y="38" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="28" font-weight="700">Classical Internet (TCP/IP)</text>
-            <text x="1290" y="38" text-anchor="middle" fill="#a5b4fc" font-family="Inter, sans-serif" font-size="28" font-weight="700">Quantum Internet (RFC 9340)</text>
-
-            <!-- Center divider -->
-            <line x1="840" y1="60" x2="840" y2="466" stroke="#475569" stroke-width="2" stroke-dasharray="8 8"></line>
-            <circle cx="840" cy="264" r="34" fill="#0f172a" stroke="#fb7185" stroke-width="2.5"></circle>
-            <text x="840" y="275" text-anchor="middle" fill="#fb7185" font-family="Inter, sans-serif" font-size="34" font-weight="700">≠</text>
-
-            <!-- Layer 1 -->
-            <rect x="24" y="68" width="732" height="82" rx="14" fill="#070b14" fill-opacity="0.82" stroke="#64748b" stroke-width="1.8"></rect>
-            <text x="56" y="103" fill="#94a3b8" font-family="Inter, sans-serif" font-size="16" font-weight="700">PACKETS</text>
-            <text x="56" y="133" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="26" font-weight="700">Bits + Packet Headers</text>
-
-            <rect x="924" y="68" width="732" height="82" rx="14" fill="#0f1734" fill-opacity="0.86" stroke="#818cf8" stroke-width="2"></rect>
-            <text x="956" y="103" fill="#a5b4fc" font-family="Inter, sans-serif" font-size="16" font-weight="700">NETWORK RESOURCE</text>
-            <text x="956" y="133" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="26" font-weight="700">Headerless Bell Pairs (2 Nodes)</text>
-
-            <!-- Layer 2 -->
-            <rect x="24" y="172" width="732" height="82" rx="14" fill="#070b14" fill-opacity="0.82" stroke="#64748b" stroke-width="1.8"></rect>
-            <text x="56" y="207" fill="#94a3b8" font-family="Inter, sans-serif" font-size="16" font-weight="700">AMPLIFY / RETRY</text>
-            <text x="56" y="237" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="26" font-weight="700">Amplifiers &amp; ARQ</text>
-
-            <rect x="924" y="172" width="732" height="82" rx="14" fill="#0f1734" fill-opacity="0.86" stroke="#818cf8" stroke-width="2"></rect>
-            <text x="956" y="207" fill="#a5b4fc" font-family="Inter, sans-serif" font-size="16" font-weight="700">NO COPYING</text>
-            <text x="956" y="237" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="26" font-weight="700">Quantum Repeaters (No-Cloning)</text>
-
-            <!-- Layer 3 -->
-            <rect x="24" y="276" width="732" height="82" rx="14" fill="#070b14" fill-opacity="0.82" stroke="#64748b" stroke-width="1.8"></rect>
-            <text x="56" y="311" fill="#94a3b8" font-family="Inter, sans-serif" font-size="16" font-weight="700">FORWARDING</text>
-            <text x="56" y="341" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="26" font-weight="700">Store-and-Forward</text>
-
-            <rect x="924" y="276" width="732" height="82" rx="14" fill="#0f1734" fill-opacity="0.86" stroke="#22d3ee" stroke-width="2"></rect>
-            <text x="956" y="311" fill="#22d3ee" font-family="Inter, sans-serif" font-size="16" font-weight="700">FORWARDING</text>
-            <text x="956" y="341" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="26" font-weight="700">Store-and-Swap (Stateful)</text>
-
-            <!-- Layer 4 -->
-            <rect x="24" y="380" width="732" height="82" rx="14" fill="#070b14" fill-opacity="0.82" stroke="#64748b" stroke-width="1.8"></rect>
-            <text x="56" y="415" fill="#94a3b8" font-family="Inter, sans-serif" font-size="16" font-weight="700">TE / CONTROL</text>
-            <text x="56" y="445" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="24" font-weight="700">MPLS (BPS) · OSPF · GMPLS</text>
-
-            <rect x="924" y="380" width="732" height="82" rx="14" fill="#0f1734" fill-opacity="0.86" stroke="#34d399" stroke-width="2"></rect>
-            <text x="956" y="415" fill="#34d399" font-family="Inter, sans-serif" font-size="16" font-weight="700">VIRTUAL CIRCUIT</text>
-            <text x="956" y="445" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="24" font-weight="700">QVC (BPPS + F) · Classical Control</text>
-          </svg>
-        </div>
-      </div>
-
-      <!-- 4 barrier badges -->
-      <div class="barrier-grid">
-        <div class="barrier-card">
-          <svg class="icon-svg text-coral" viewBox="0 0 28 28" role="img" aria-label="No-cloning icon">
-            <rect x="6" y="6" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"></rect>
-            <line x1="4" y1="24" x2="24" y2="4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></line>
-          </svg>
-          <div>
-            <div class="barrier-title">No-Cloning</div>
-            <div class="barrier-sub">Unknown states uncopyable</div>
-          </div>
-        </div>
-
-        <div class="barrier-card is-amber">
-          <svg class="icon-svg text-amber" viewBox="0 0 28 28" role="img" aria-label="Measurement collapse icon">
-            <circle cx="14" cy="14" r="9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-dasharray="4 3"></circle>
-            <circle cx="14" cy="14" r="3" fill="currentColor"></circle>
-          </svg>
-          <div>
-            <div class="barrier-title">Measurement Collapse</div>
-            <div class="barrier-sub">No header peeking</div>
-          </div>
-        </div>
-
-        <div class="barrier-card">
-          <svg class="icon-svg text-coral" viewBox="0 0 28 28" role="img" aria-label="Direct link limit icon">
-            <path d="M4 6 C 10 6, 12 20, 24 22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
-            <circle cx="24" cy="22" r="2.6" fill="currentColor"></circle>
-          </svg>
-          <div>
-            <div class="barrier-title">Direct Loss (~tens km)</div>
-            <div class="barrier-sub">Fiber · repeater needed</div>
-          </div>
-        </div>
-
-        <div class="barrier-card is-amber">
-          <svg class="icon-svg text-amber" viewBox="0 0 28 28" role="img" aria-label="Memory and rate icon">
-            <circle cx="14" cy="14" r="9.5" fill="none" stroke="currentColor" stroke-width="2.2"></circle>
-            <path d="M14 8v6l4 3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
-          </svg>
-          <div>
-            <div class="barrier-title">Short Memory</div>
-            <div class="barrier-sub">Networked seconds · ~10 Hz</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="slide-foot">
-      <span class="foot-source">Source: IRTF RFC 9340 §§ 4.1, 5.1, 5.3.1, 7</span>
-      <span class="foot-source mono">SPEAKER 3 · 1 OF 4</span>
-    </div>
-  </div>
-  <aside class="notes">
-    That brings us to IRTF RFC ninety-three forty, written for classical network engineers. We cannot run TCP/IP on qubits, because four barriers stand in the way, in section four point one. First, the measurement problem: reading a qubit destroys its superposition. Second, the no-cloning theorem forbids copying an unknown qubit, so amplifiers, buffers, and repeat requests are impossible. Third, fidelity ranges from zero to one, and a state below zero point five is unusable, forcing a trade between entanglement rate and quality. Fourth, sending qubits directly over long distances fails, so networks distribute known Bell pairs instead. Section five therefore flips store-and-forward into store-and-swap. Section five point three point one then pairs a classical control plane, handling routing and signaling, with two data planes: a classical data plane for ordinary packets, and a quantum data plane carrying Bell pairs with low-level heralding.
-  </aside>
-</section>
-
-<!-- =========================================================
-     SLIDE 9 — PART 3 · S3 — REPEATERS, SWAPPING & TELEPORTATION
-     ========================================================= -->
-<section class="slide" data-act="p3" data-background-color="#070b14" data-slide-number="9">
   <div class="slide-content">
     <div class="act-bar">
       <div class="act-id mono">
@@ -1028,19 +892,19 @@
           <span class="act-seg is-p2 is-dim"></span>
           <span class="act-seg is-p3"></span>
         </div>
-        <span class="mono slide-idx">09 / 12</span>
+        <span class="mono slide-idx">08 / 11</span>
       </div>
     </div>
 
     <div class="slide-head">
       <h2>Repeaters, Swapping &amp; Teleportation</h2>
-      <span class="pill pill-indigo">IRTF RFC 9340 §§ 4.2–4.4</span>
+      <span class="pill pill-indigo">IRTF RFC 9340 §§ 4.1–4.4</span>
     </div>
 
     <div class="slide-body">
       <div class="card card-indigo" style="flex: 1 1 auto; justify-content: center;">
         <div class="svg-frame">
-          <svg viewBox="0 0 1680 576" role="img" aria-label="Three-step quantum internet protocol: 1 Elementary Bell pairs linking flying photons to matter qubits with heralding, 2 Entanglement swapping via store-and-swap and distillation, 3 Quantum teleportation using BSM, 2 classical bits, and Pauli fix">
+          <svg viewBox="0 0 1680 576" role="img" aria-label="Three-step quantum internet protocol: 1 Elementary Bell pairs linking flying photons to matter qubits with heralding, 2 Entanglement swapping via joint Bell-state measurement and distillation, 3 Quantum teleportation using BSM, 2 classical bits, and Pauli fix">
             <!-- STEP 1 -->
             <rect x="16" y="12" width="1648" height="170" rx="16" fill="#070b14" fill-opacity="0.78" stroke="#818cf8" stroke-width="1.6" stroke-opacity="0.65"></rect>
             <rect x="40" y="54" width="56" height="56" rx="28" fill="#818cf8" fill-opacity="0.2" stroke="#818cf8" stroke-width="2"></rect>
@@ -1119,7 +983,7 @@
             <polygon points="1016,479 1002,471 1002,487" fill="#f59e0b"></polygon>
             <rect x="712" y="438" width="240" height="32" rx="16" fill="#231a08" stroke="#f59e0b" stroke-width="1.5"></rect>
             <text x="832" y="460" text-anchor="middle" fill="#f59e0b" font-family="Inter, sans-serif" font-size="17" font-weight="700">2 Classical Bits (m₁, m₂)</text>
-            <text x="832" y="514" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="16" font-weight="600">Classical fiber / TCP-IP</text>
+            <text x="832" y="514" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="16" font-weight="600">Classical channel (2 bits)</text>
 
             <!-- Bob Pauli fix box -->
             <rect x="1020" y="441" width="154" height="76" rx="14" fill="#0b1f1c" stroke="#34d399" stroke-width="2.5"></rect>
@@ -1139,26 +1003,26 @@
       </div>
 
       <div class="pill-row" style="justify-content: center; gap: 20px;">
-        <span class="pill pill-indigo">Quantum Routers</span>
-        <span class="pill pill-amber">Automated Repeaters</span>
-        <span class="pill pill-emerald">Optical LAN Switches</span>
+        <span class="pill pill-indigo">No-Cloning (No Copying)</span>
+        <span class="pill pill-amber">Fiber: tens km · Sat: ~1,000 km</span>
+        <span class="pill pill-emerald">Bell Pairs + 2 Classical Bits</span>
       </div>
     </div>
 
     <div class="slide-foot">
-      <span class="foot-source">Source: IRTF RFC 9340 §§ 4.2–4.4</span>
-      <span class="foot-source mono">SPEAKER 3 · 2 OF 4</span>
+      <span class="foot-source">Source: IRTF RFC 9340 §§ 4.1–4.4</span>
+      <span class="foot-source mono">SPEAKER 3 · 1 OF 3</span>
     </div>
   </div>
   <aside class="notes">
-    Sections four point two through four point four describe the protocol step by step. Four maximally entangled Bell pair states are our shared building block. First, elementary link generation pairs a flying photon with a stationary matter qubit via a transducer, confirmed by heralding, at the midpoint, the source, or both endpoints. Direct links fade to almost nothing beyond a few tens of kilometers in fiber, while satellite links reach roughly one thousand kilometers, so long routes need quantum repeaters. Next, a repeater performs entanglement swapping: a joint Bell-state measurement stitches two shorter Bell pairs into one longer pair, and distillation cleans accumulated noise. Finally, teleportation transfers an unknown qubit from Alice to Bob. Alice performs a Bell-state measurement, sends two classical bits over the classical channel, and Bob applies a matching Pauli correction. The original state is destroyed, and because the result depends on those two classical bits, teleportation can never beat the speed of light.
+    Thanks! IRTF RFC ninety-three forty answers that exact question. We cannot just copy or boost an unknown qubit along a cable, because physics forbids copying unknown quantum states, known as the no-cloning theorem, and direct signals fade to almost nothing past a few tens of kilometers in optical fiber, or roughly one thousand kilometers by satellite. Instead, quantum networks build shared entangled Bell pairs in three steps. First, elementary link generation pairs a flying photon with a stationary matter qubit through a transducer, confirmed by heralding at the midpoint, the source, or both endpoints. Second, a quantum repeater performs entanglement swapping: a joint Bell-state measurement stitches two short Bell pairs into one long Alice-to-Bob pair, while distillation cleans accumulated noise. Third, quantum teleportation transfers an unknown qubit from Alice to Bob: Alice runs a Bell-state measurement, sends two ordinary classical bits, and Bob applies a matching Pauli X or Z correction. The original state is destroyed, and because Bob must wait for those two classical bits, teleportation can never beat the speed of light.
   </aside>
 </section>
 
 <!-- =========================================================
-     SLIDE 10 — PART 3 · S3 — CORE ICT MATH & BOTTLENECKS
+     SLIDE 9 — PART 3 · S3 — CORE ICT MATH & BOTTLENECKS
      ========================================================= -->
-<section class="slide" data-act="p3" data-background-color="#070b14" data-slide-number="10">
+<section class="slide" data-act="p3" data-background-color="#070b14" data-slide-number="9">
   <div class="slide-content">
     <div class="act-bar">
       <div class="act-id mono">
@@ -1172,7 +1036,7 @@
           <span class="act-seg is-p2 is-dim"></span>
           <span class="act-seg is-p3"></span>
         </div>
-        <span class="mono slide-idx">10 / 12</span>
+        <span class="mono slide-idx">09 / 11</span>
       </div>
     </div>
 
@@ -1287,19 +1151,19 @@
     </div>
 
     <div class="slide-foot">
-      <span class="foot-source">Source: IRTF RFC 9340 §§ 4.4.2, 5.4</span>
-      <span class="foot-source mono">SPEAKER 3 · 3 OF 4</span>
+      <span class="foot-source">Source: arXiv:2504.02500 §§ 2.1, 3.4, 4.4, 7.2 · IRTF RFC 9340 §§ 4.1–4.4, 5.4</span>
+      <span class="foot-source mono">SPEAKER 3 · 2 OF 3</span>
     </div>
   </div>
   <aside class="notes">
-    Here are the four core equations we kept for an ICT audience. First, alpha ket zero plus beta ket one, with alpha squared plus beta squared equal to one, so n qubits span two to the n states. Second, a CNOT gate on an equal superposition pair produces the Bell state zero-zero plus one-one over root two — our two-coin rule from Slide three. Third, h times f much greater than Boltzmann's k times T explains why millikelvin cooling beats microwave noise. Fourth, fidelity F sits between zero and one, with anything below zero point five unusable. Real bottlenecks follow directly: fiber fades past a few tens of kilometers, satellite stretches to roughly one thousand kilometers, nitrogen-vacancy nodes generate entanglement near only ten hertz, communication qubits stay scarce, networked memories last seconds versus roughly one minute outside a network, and platforms still cannot interconnect directly. [pause] Add the seven-order-of-magnitude RSA gap from Speaker Two, and the remaining challenge is clear.
+    Every idea in our talk connects directly to four core formulas. First, a qubit's state is alpha ket zero plus beta ket one, where alpha squared plus beta squared equals one, so n qubits span two to the n states. Second, the Bell pair phi plus equals zero-zero plus one-one divided by root two, the exact shared pair our repeaters stitch together and our two magic coins from Slide three. Third, h-bar omega zero-one much greater than k-B times T explains why chips need millikelvin cooling to beat heat noise, while code distance d greater than or equal to two t plus one and n to the power of L show how error correction fixes t errors at steep qubit cost. Fourth, fidelity F runs from zero to one, with anything below zero point five unusable, alongside the ten-to-the-seven-times RSA error gap from Speaker Two. On the right, RFC ninety-three forty's real bottlenecks stand out: fiber fades past tens of kilometers, satellites reach roughly one thousand kilometers, nitrogen-vacancy nodes run near ten hertz, networked memories last only seconds versus one minute alone, nodes often hold just one communication qubit, and superconducting chips still need optical transducers.
   </aside>
 </section>
 
 <!-- =========================================================
-     SLIDE 11 — PART 3 · S3 + ALL — BENEFITS, CHALLENGES & TAKEAWAY
+     SLIDE 10 — PART 3 · S3 + ALL — BENEFITS, CHALLENGES & TAKEAWAY
      ========================================================= -->
-<section class="slide" data-act="p3" data-background-color="#070b14" data-slide-number="11">
+<section class="slide" data-act="p3" data-background-color="#070b14" data-slide-number="10">
   <div class="slide-content">
     <div class="act-bar">
       <div class="act-id mono">
@@ -1313,7 +1177,7 @@
           <span class="act-seg is-p2 is-dim"></span>
           <span class="act-seg is-p3"></span>
         </div>
-        <span class="mono slide-idx">11 / 12</span>
+        <span class="mono slide-idx">10 / 11</span>
       </div>
     </div>
 
@@ -1372,7 +1236,7 @@
 
       <!-- Bottom Highlight Bar -->
       <div class="hybrid-bar">
-        <span class="hybrid-title">Hybrid Internet: Classical Control Plane + Quantum Data Plane</span>
+        <span class="hybrid-title">Hybrid Future: Classical Internet + Quantum Links</span>
         <div class="pill-row">
           <span class="pill pill-cyan">S1 · Qubits</span>
           <span class="pill pill-emerald">S2 · QEC</span>
@@ -1383,21 +1247,21 @@
 
     <div class="slide-foot">
       <span class="foot-source">Sources: IRTF RFC 9340 § 6.2 · arXiv:2504.02500 § 4 · IRTF RFC 9340 § 5.4</span>
-      <span class="foot-source mono">SPEAKER 3 + ALL · 4 OF 4</span>
+      <span class="foot-source mono">SPEAKER 3 + ALL · 3 OF 3</span>
     </div>
   </div>
   <aside class="notes">
-    Let's weigh the real ICT impact, drawing on RFC ninety-three forty section six. One major advantage is entanglement-based quantum key distribution, alongside clustered and distributed quantum computing, distributed sensing, conference key agreement, secret sharing, and precise clock synchronization. Yet real challenges remain steep: millikelvin cooling, the no-cloning theorem, short memory lifetimes, slow node rates, and platforms that still cannot interconnect directly. [pause] To conclude, quantum networks are set to complement, not replace, classical TCP/IP, inside one hybrid internet.
+    Let's weigh the real ICT impact, drawing on RFC ninety-three forty section six. One major advantage is entanglement-based quantum key distribution, alongside clustered and distributed quantum computing, distributed sensing, conference key agreement, secret sharing, and precise clock synchronization. Yet real challenges remain steep: millikelvin cooling, the no-cloning theorem, short memory lifetimes, slow node rates, and platforms that still cannot interconnect directly. [pause] To conclude, quantum networks are set to complement, not replace, today's classical internet, working together as one hybrid system.
 Fragile qubits start out cold, inside millikelvin machines.
 Error correction and modular chips are steadily pushing those limits back.
-And RFC ninety-three forty shows how networks will link them all together.
+And RFC ninety-three forty shows how repeaters and teleportation will link them together.
   </aside>
 </section>
 
 <!-- =========================================================
-     SLIDE 12 — REFERENCES & Q&A (STRICTLY 2 SOURCES)
+     SLIDE 11 — REFERENCES & Q&A (STRICTLY 2 SOURCES)
      ========================================================= -->
-<section class="slide" data-act="refs" data-background-color="#070b14" data-slide-number="12">
+<section class="slide" data-act="refs" data-background-color="#070b14" data-slide-number="11">
   <div class="slide-content">
     <div class="act-bar">
       <div class="act-id mono">
@@ -1411,7 +1275,7 @@ And RFC ninety-three forty shows how networks will link them all together.
           <span class="act-seg is-p2"></span>
           <span class="act-seg is-p3"></span>
         </div>
-        <span class="mono slide-idx">12 / 12</span>
+        <span class="mono slide-idx">11 / 11</span>
       </div>
     </div>
 
@@ -1474,7 +1338,7 @@ And RFC ninety-three forty shows how networks will link them all together.
           </div>
 
           <div class="pill-row">
-            <span class="pill pill-indigo">TCP/IP Barriers</span>
+            <span class="pill pill-indigo">No-Cloning &amp; Bell Pairs</span>
             <span class="pill">Repeaters &amp; Teleport</span>
             <span class="pill">Limits &amp; Use Cases</span>
           </div>
@@ -1497,7 +1361,7 @@ And RFC ninety-three forty shows how networks will link them all together.
     </div>
   </div>
   <aside class="notes">
-    Here are our two official sources, fifty-six pages total, with clickable links on our final slide: Mohebi and Mohseni on Josephson-junction QPUs, and IRTF RFC ninety-three forty on Quantum Internet architecture. Thank you for listening, and we welcome questions for all three speakers.
+    Here are our two official sources, fifty-six pages total, with clickable links on our final slide: Mohebi and Mohseni on Josephson-junction QPUs, and IRTF RFC ninety-three forty on Quantum Internet principles. Thank you for listening, and we welcome questions for all three speakers.
   </aside>
 </section>
 
